@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cine Verde - Cinema Online</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo">
+                    <div class="logo-box">CV</div>
+                    <div class="logo-text">
+                        <h1>CINE</h1>
+                        <p>VERDE</p>
+                    </div>
+                </a>
+                
+                <nav class="nav-desktop">
+                    <a href="#home">Início</a>
+                    <a href="#filmes">Filmes</a>
+                    <a href="#contato">Contato</a>
+                    <a href="#login" class="btn-login">Login</a>
+                </nav>
+
+                <button class="menu-toggle" id="menuToggle">☰</button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <nav class="nav-mobile" id="navMobile">
+                <a href="#home">Início</a>
+                <a href="#filmes">Filmes</a>
+                <a href="#contato">Contato</a>
+                <a href="#login" class="btn-login">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-bg" style="background-image: url('https://d2xsxph8kpxj0f.cloudfront.net/310519663593058512/Qdc4HpNdBRNMzeiKYJ7CP2/hero-banner-cine-verde-9iy8pzSJFUw4QdFAirANFV.webp')"></div>
+            <div class="hero-overlay"></div>
+            <div class="container">
+                <div class="hero-content">
+                    <h1>CINE VERDE</h1>
+                    <p>Descubra histórias que transcendem a tela</p>
+                    <button class="btn-primary" onclick="scrollToFilmes()">Explorar Filmes →</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Movie Section -->
+        <section class="featured" id="featured">
+            <div class="container">
+                <div class="featured-grid">
+                    <div class="featured-image">
+                        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=600&h=800&fit=crop" alt="Featured Movie">
+                    </div>
+                    <div class="featured-info">
+                        <p class="featured-label">EM DESTAQUE</p>
+                        <h2>Casablanca Reloaded</h2>
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="score">8.9/10</span>
+                        </div>
+                        <p class="synopsis">Uma história clássica de amor e sacrifício em tempos de guerra, reimaginada para os dias modernos com uma perspectiva cinematográfica inovadora.</p>
+                        <div class="featured-details">
+                            <div>
+                                <p class="label">Diretor</p>
+                                <p class="value">Diretor Renomado</p>
+                            </div>
+                            <div>
+                                <p class="label">Duração</p>
+                                <p class="value">138 min</p>
+                            </div>
+                        </div>
+                        <button class="btn-primary">Ver Detalhes</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Genre Filter Section -->
+        <section class="filmes" id="filmes">
+            <div class="container">
+                <h2>Filtrar por Gênero</h2>
+                
+                <div class="genre-filter">
+                    <button class="genre-btn active" data-genre="todos">Todos</button>
+                    <button class="genre-btn" data-genre="acao">Ação</button>
+                    <button class="genre-btn" data-genre="comedia">Comédia</button>
+                    <button class="genre-btn" data-genre="drama">Drama</button>
+                    <button class="genre-btn" data-genre="ficcao">Ficção Científica</button>
+                    <button class="genre-btn" data-genre="terror">Terror</button>
+                    <button class="genre-btn" data-genre="romance">Romance</button>
+                    <button class="genre-btn" data-genre="aventura">Aventura</button>
+                    <button class="genre-btn" data-genre="misterio">Mistério</button>
+                </div>
+
+                <div class="movies-grid" id="moviesGrid">
+                    <!-- Movies will be inserted here by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta">
+            <div class="container">
+                <h2>Pronto para a Próxima Sessão?</h2>
+                <p>Crie sua conta e comece a explorar nossa vasta coleção de filmes.</p>
+                <button class="btn-primary" onclick="scrollToLogin()">Criar Conta Agora</button>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contato">
+            <div class="container">
+                <h2>ENTRE EM CONTATO</h2>
+                <p>Tem uma pergunta ou sugestão? Adoraríamos ouvir de você.</p>
+                
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="info-box">
+                            <h3>📧 Email</h3>
+                            <p>contato@cineverde.com</p>
+                            <p class="subtitle">Resposta em até 24 horas</p>
+                        </div>
+                        <div class="info-box">
+                            <h3>📞 Telefone</h3>
+                            <p>(11) 3000-0000</p>
+                            <p class="subtitle">Seg-Sex, 9h-18h</p>
+                        </div>
+                        <div class="info-box">
+                            <h3>📍 Endereço</h3>
+                            <p>Av. Paulista, 1000<br>São Paulo, SP</p>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contactForm">
+                        <input type="text" placeholder="Nome Completo" required>
+                        <input type="email" placeholder="Email" required>
+                        <input type="text" placeholder="Assunto" required>
+                        <textarea placeholder="Sua mensagem..." rows="6" required></textarea>
+                        <button type="submit" class="btn-primary">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Login Section -->
+        <section class="login" id="login">
+            <div class="container">
+                <div class="login-box">
+                    <div class="login-tabs">
+                        <button class="tab-btn active" data-tab="login-form">Login</button>
+                        <button class="tab-btn" data-tab="register-form">Registrar</button>
+                    </div>
+
+                    <!-- Login Form -->
+                    <form class="login-form active" id="login-form">
+                        <h2>Bem-vindo</h2>
+                        <input type="email" placeholder="Email" required>
+                        <input type="password" placeholder="Senha" required>
+                        <label>
+                            <input type="checkbox"> Lembrar-me
+                        </label>
+                        <button type="submit" class="btn-primary">Entrar</button>
+                    </form>
+
+                    <!-- Register Form -->
+                    <form class="login-form" id="register-form">
+                        <h2>Criar Conta</h2>
+                        <input type="text" placeholder="Nome Completo" required>
+                        <input type="email" placeholder="Email" required>
+                        <input type="password" placeholder="Senha" required>
+                        <input type="password" placeholder="Confirmar Senha" required>
+                        <label>
+                            <input type="checkbox" required> Concordo com os termos
+                        </label>
+                        <button type="submit" class="btn-primary">Criar Conta</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Cine Verde</h3>
+                    <p>Sua plataforma de cinema online com os melhores filmes.</p>
+                </div>
+                <div>
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#filmes">Filmes</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                        <li><a href="#login">Login</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contato</h4>
+                    <p>📧 contato@cineverde.com</p>
+                    <p>📞 (11) 3000-0000</p>
+                    <p>📍 São Paulo, SP</p>
+                </div>
+                <div>
+                    <h4>Siga-nos</h4>
+                    <div class="social-links">
+                        <a href="#">f</a>
+                        <a href="#">@</a>
+                        <a href="#">𝕏</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Cine Verde. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
